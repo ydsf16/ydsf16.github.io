@@ -4,6 +4,7 @@ title: AirSteady
 lang: en
 status: "0.20.10 Test build"
 summary: Stabilize telephoto aviation footage locally with batch analysis, aircraft selection, tracking repairs and framing keyframes.
+cardImage: /media/products/air-steady/interface-0.20.10.png
 featured: true
 priority: 90
 platforms: [macOS, Windows]
@@ -15,6 +16,10 @@ relatedNotes: [air-steady-yolo-slam]
 A desktop stabilization tool for telephoto aviation footage. Analyze a batch, review uncertain sections, repair tracking and export your selected clips.
 
 [Open the user guide (Chinese)](https://my.feishu.cn/wiki/VVsDwawHxiaOIlkvOFMce7fvnhe?from=from_copylink)
+
+[View full screenshot](/media/products/air-steady/interface-0.20.10.png)
+
+![AirSteady 0.20.10 interface: original and stabilized split view, clip list and stabilization controls](/media/products/air-steady/interface-0.20.10.png)
 
 ## From footage to finished video
 

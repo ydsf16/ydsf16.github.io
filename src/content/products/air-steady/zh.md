@@ -4,6 +4,7 @@ title: AirSteady 航迹稳拍
 lang: zh
 status: "0.20.10 测试版"
 summary: 把长焦航空素材变成自然稳定的成片：批量分析、主机选择、局部补跟和关键帧构图，全部在本机完成。
+cardImage: /media/products/air-steady/interface-0.20.10.png
 featured: true
 priority: 90
 platforms: [macOS, Windows]
@@ -15,6 +16,10 @@ relatedNotes: [air-steady-yolo-slam]
 面向长焦拍飞机的桌面稳像工具。先批量分析，再集中检查问题片段，最后一起导出。
 
 [打开软件使用说明](https://my.feishu.cn/wiki/VVsDwawHxiaOIlkvOFMce7fvnhe?from=from_copylink)
+
+[查看完整截图](/media/products/air-steady/interface-0.20.10.png)
+
+![AirSteady 0.20.10 软件界面：原片与稳像分屏对比、素材列表和防抖设置](/media/products/air-steady/interface-0.20.10.png)
 
 ## 从素材到成片
 
