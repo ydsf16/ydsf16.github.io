@@ -28,13 +28,3 @@ Import multiple clips for sequential analysis. Natural follow preserves smooth m
 Select the main aircraft in a formation. Repair a short section by selecting a clear aircraft or reliable texture, then review both ends. Position and scale keyframes refine framing; a single keyframe applies throughout the clip.
 
 Exports use a snapshot of settings at queue time. Export again after further edits. Automatic export skips clips requiring review; manual export includes them by default. Analysis and export run locally.
-
-## Version 0.20.10
-
-More frequent early detection before target confirmation, checked opening-track recovery after identity confirmation, and gradual drift suppression at the start and end of natural-follow shots. Recovery stops at cuts, occlusions or uncertain identity. Existing clips reuse analysis caches; changing framing does not rerun detection.
-
-## Platforms and test status
-
-Apple silicon Mac with a macOS 13.0 deployment target, plus a Windows x64 portable test build. The Mac package is ad-hoc signed and not notarized; the Windows package is unsigned. Recorded checks cover Mac and Wine compatibility; macOS 13 and native Windows hardware remain unverified.
-
-Review flags can miss problems or produce false alarms. Check important sections and exported footage. See the guide above for usage and availability.
