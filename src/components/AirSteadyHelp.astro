@@ -1,0 +1,28 @@
+---
+interface Props { locale: string; privacy: boolean }
+const { locale, privacy } = Astro.props;
+const zh = locale === 'zh';
+const link = (page: string) => `/${locale}/products/air-steady/${page}/`;
+---
+<section class="shell page-intro legal-page">
+  <p class="eyebrow">TinyGrapeLab / AirSteady</p>
+  {privacy ? <>
+    <h1>{zh ? '航迹稳拍隐私政策' : 'AirSteady Privacy Policy'}</h1>
+    <p>{zh ? '生效日期为 2026 年 12 月 27 日。AirSteady 由 TinyGrapeLab 开发，使用视频处理功能无需注册账户。' : 'Effective December 27, 2026. AirSteady is developed by TinyGrapeLab. No app account is required to process videos.'}</p>
+    <h2>{zh ? '视频与本机数据' : 'Video and local data'}</h2>
+    <p>{zh ? '跟踪、稳像、预览和导出均在 Mac 上完成。应用不会把原片或成片上传到我们的服务器。素材路径、最近使用记录、设置、工程恢复信息、分析缓存和免费导出次数保存在本机。你可以清除最近打开记录，在文件菜单管理分析缓存，并自行删除另存的工程和视频。' : 'Tracking, stabilization, preview and export run on your Mac. The app does not upload footage or exports to our servers. File paths, recent items, preferences, recovery data, analysis caches and trial usage stay on your Mac. You can clear recent items, manage caches in the File menu and delete saved projects and exports yourself.'}</p>
+    <h2>{zh ? '购买与兑换' : 'Purchases and redemption'}</h2>
+    <p>{zh ? 'Mac App Store 版通过 Apple 处理购买、兑换和恢复购买。应用使用 Apple 提供的交易状态确认是否解锁。我们不会收到你的银行卡信息。' : 'Apple handles purchases, redemption and restoration in the Mac App Store edition. The app uses transaction status from Apple to verify access. We do not receive your payment card details.'}</p>
+    <h2>{zh ? '反馈与联系' : 'Feedback and contact'}</h2>
+    <p>{zh ? '使用说明、反馈表和交流页面在浏览器中打开，由飞书提供服务。主动提交的反馈和联系方式用于排查问题及回复。外部服务按其隐私政策处理访问数据。如需查询或申请删除反馈，请联系' : 'The guide, feedback form and community links open Feishu in your browser. Feedback and contact details you submit are used to investigate and respond to issues. External services process visits under their own privacy policies. To ask about your data or request deletion of feedback, contact'} <a href="mailto:ydsf16@163.com">ydsf16@163.com</a>.</p>
+    <a href={link('support')}>{zh ? '技术支持' : 'Support'}</a>
+  </> : <>
+    <h1>{zh ? '航迹稳拍技术支持' : 'AirSteady Support'}</h1>
+    <p>{zh ? '遇到导入、跟踪、导出或购买问题，请发邮件至' : 'For help with importing, tracking, exports or purchases, email'} <a href="mailto:ydsf16@163.com">ydsf16@163.com</a>{zh ? '。请注明 Mac 型号、系统与应用版本，以及复现步骤。无需发送原片、密码或付款资料。' : '. Include your Mac model, macOS and app versions and steps to reproduce the issue. Please omit footage, passwords and payment details.'}</p>
+    <h2>{zh ? '免费导出如何计算？' : 'How are free exports counted?'}</h2>
+    <p>{zh ? 'Mac App Store 版在本机提供 10 次免费导出。批量导出按成功生成的视频数计算。预览、失败和取消不扣次数。用完后可一次购买永久解锁。' : 'The Mac App Store edition includes 10 free exports locally. Each completed video in a batch counts once. Previews, failed and cancelled exports do not count. A one-time purchase unlocks unlimited exports.'}</p>
+    <h2>{zh ? '如何使用免费码或恢复购买？' : 'How do I redeem a code or restore a purchase?'}</h2>
+    <p>{zh ? '在 macOS 15 或更高版本中，点击工具栏的“兑换码”，按 Apple 提示操作。旧系统请打开随码提供的 Apple 兑换链接。换机或重装后，使用原 Apple 账户登录 App Store，点击“恢复购买”。' : 'On macOS 15 or later, choose Redeem Code in the toolbar and follow Apple’s instructions. On earlier systems, use the Apple redemption link supplied with the code. After reinstalling or switching Macs, sign in to the App Store with the original Apple Account and choose Restore Purchases.'}</p>
+    <a href="https://my.feishu.cn/wiki/VVsDwawHxiaOIlkvOFMce7fvnhe#NDECdoUU5ow3e4xudnEcUAUinBb">{zh ? '使用说明' : 'Guide (Chinese)'}</a> · <a href={link('privacy')}>{zh ? '隐私政策' : 'Privacy policy'}</a>
+  </>}
+</section>
